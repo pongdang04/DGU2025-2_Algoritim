@@ -1,0 +1,32 @@
+문제 요약 (Sequence Matching with Phone Book)
+
+본 과제는 Phone Book 기반의 시퀀스 매칭을 구현하고, Trivial Matching과 Perfect Matching 두 가지 방식의 성능을 비교하는 것을 목표로 한다.
+
+DNA 시퀀스는 A, C, G, T 네 가지 염기로 구성되며, 본 문제에서는 긴 레퍼런스 문자열에서 짧은 read 시퀀스의 위치를 찾는 작업을 수행한다. Phone Book은 레퍼런스 문자열의 부분 시퀀스들을 미리 인덱싱하여 탐색 효율을 높이는 자료구조이다.
+
+
+입력 데이터 및 조건은 다음과 같다.
+
+- 레퍼런스 문자열: 길이 10,000인 랜덤 ACGT 문자열
+- Phone Book 구성: 길이 6인 시퀀스들의 인덱스로 구성
+- 탐색 대상 read: 길이 18인 ACGT 시퀀스
+- 허용 미스매치 수: 2
+
+구현 및 출력 요구사항은 다음과 같다.
+
+- 길이 10,000인 랜덤 ACGT 레퍼런스 문자열 생성
+- 길이 6인 시퀀스들로 Phone Book 구성
+- 길이 18인 탐색용 read 시퀀스 생성
+- Trivial Matching 수행
+
+- match가 발생한 위치 출력
+- match를 찾을 때까지의 비교 횟수 출력
+
+
+- Perfect Matching 수행
+
+- match가 발생한 위치 출력
+- match를 찾을 때까지의 비교 횟수 출력
+
+
+- 두 방식의 결과 및 성능 비교
